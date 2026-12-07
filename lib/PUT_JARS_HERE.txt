@@ -1,0 +1,4 @@
+ضع هنا المكتبات (Jar):
+  1) sqlite-jdbc-3.36.0.3.jar      (وضع الجهاز الواحد)   https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.36.0.3/sqlite-jdbc-3.36.0.3.jar
+  2) mysql-connector-java-5.1.49.jar (وضع الشبكة المحلية)  https://repo1.maven.org/maven2/mysql/mysql-connector-java/5.1.49/mysql-connector-java-5.1.49.jar
+     (إن كان خادمك MySQL 8 حقيقياً وليس XAMPP/MariaDB: https://repo1.maven.org/maven2/mysql/mysql-connector-java/8.0.33/mysql-connector-java-8.0.33.jar)
