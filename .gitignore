@@ -1,0 +1,20 @@
+# ملفات البناء والنواتج
+build/
+build_tmp/
+build_test/
+dist/
+installer/
+nbproject/private/
+
+# بيانات التشغيل (قاعدة البيانات والنسخ الاحتياطية) — لا تُرفع إلى GitHub أبداً
+data/
+backups/
+
+# إعدادات هذا الجهاز: فيها كلمة مرور قاعدة البيانات
+config/lfms.properties
+
+# ملفات النظام والمحررات
+*.class
+*.log
+.DS_Store
+Thumbs.db
